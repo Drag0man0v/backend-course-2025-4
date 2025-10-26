@@ -16,5 +16,8 @@
     "url": "https://github.com/Drag0man0v/backend-course-2025-4/issues"
   },
   "homepage": "https://github.com/Drag0man0v/backend-course-2025-4#readme",
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "commander": "^14.0.2"
+  }
 }
